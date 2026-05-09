@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Calendar</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="panel">
+        <div class="grain"></div>
+
+        <header class="topbar">
+          <span class="title" id="ownerName">Steve's Calendar</span>
+        </header>
+
+        <div class="photo" aria-hidden="true">
+          <div class="photo-inner"></div>
+        </div>
+
+        <main class="display">
+          <div class="day" id="day">29</div>
+          <div class="month" id="month">DECEMBER</div>
+        </main>
+
+        <footer class="footer">
+          <span class="weekday" id="weekday">SUNDAY</span>
+          <span class="dot"></span>
+          <span class="year" id="year">2025</span>
+        </footer>
+
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
